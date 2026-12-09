@@ -15,7 +15,7 @@ import java.net.URL
  */
 object BrevoApiService {
 
-    const val BREVO_API_KEY = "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"
+    const val BREVO_API_KEY = "insertar la api key aquí"
     const val SENDER_EMAIL = "proyectoprogra2026@gmail.com"
     const val SENDER_NAME = "MisGastos Proyecto"
     private const val BREVO_API_URL = "https://api.brevo.com/v3/smtp/email"
